@@ -1,0 +1,2 @@
+Welcome to the TempBuildingMod wiki!
+The mod can be found in the steam workshop here: [http://steamcommunity.com/sharedfiles/filedetails/?id=538418918](http://steamcommunity.com/sharedfiles/filedetails/?id=538418918)
